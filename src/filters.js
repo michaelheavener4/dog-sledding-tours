@@ -36,8 +36,8 @@
         } else if (!perPerson || n === null) {
           ok = false;
         } else if (price === "under-100" && !(n < 100)) ok = false;
-        else if (price === "100-199" && !(n >= 100 && n <= 199)) ok = false;
-        else if (price === "200-349" && !(n >= 200 && n <= 349)) ok = false;
+        else if (price === "100-199" && !(n >= 100 && n < 200)) ok = false;
+        else if (price === "200-349" && !(n >= 200 && n < 350)) ok = false;
         else if (price === "350-up" && !(n >= 350)) ok = false;
       }
       show(card, ok);

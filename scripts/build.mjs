@@ -1,10 +1,9 @@
 import { mkdirSync, readFileSync, writeFileSync, cpSync, rmSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
-const operators = JSON.parse(readFileSync(join(root, "data/operators.json"), "utf8"));
 const siteUrl = "https://michaelheavener4.github.io/dog-sledding-tours";
 
 const STATE_NAMES = {
@@ -28,7 +27,7 @@ const TYPE_LABELS = {
   "kennel-tour": "Kennel tour",
 };
 
-function esc(value) {
+export function esc(value) {
   return String(value ?? "")
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
@@ -40,14 +39,59 @@ function money(n) {
   return "$" + Number(n).toLocaleString("en-US");
 }
 
-function priceLine(op) {
+export function hasPublishedPrice(op) {
+  return op.priceMin != null || op.priceMax != null || Boolean(op.priceNote && /\d/.test(op.priceNote));
+}
+
+export function priceLine(op) {
   if (op.priceMin == null && op.priceMax == null) return "Not published as a per-person range";
-  const unit = op.priceBasis === "per-person" || op.priceBasis === "mixed" ? " per person" : "";
+  const unit =
+    op.priceBasis === "per-person" || op.priceBasis === "mixed"
+      ? " per person"
+      : op.priceBasis === "per-sled"
+        ? " per sled"
+        : "";
   if (op.priceMin != null && op.priceMax != null && op.priceMin !== op.priceMax) {
     return `${money(op.priceMin)}–${money(op.priceMax)}${unit}`;
   }
   if (op.priceMin != null) return `From ${money(op.priceMin)}${unit}`;
   return `Up to ${money(op.priceMax)}${unit}`;
+}
+
+export function formatKidText(op) {
+  if (op.kidFriendly === true) return op.kidNote || "The site says children or families can take part.";
+  if (op.kidFriendly === false) return op.kidNote || "The site limits or excludes children.";
+  return op.kidNote || "Not stated";
+}
+
+export function formatCheckedRange(list) {
+  const MONTHS = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+  ];
+  const dates = list
+    .flatMap((op) => (op.sources || []).map((s) => s.retrieved))
+    .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
+    .sort();
+  if (dates.length === 0) return "";
+  const parse = (iso) => {
+    const [y, m, d] = iso.split("-").map(Number);
+    return { y, m, d, month: MONTHS[m - 1] };
+  };
+  const first = parse(dates[0]);
+  const last = parse(dates[dates.length - 1]);
+  if (dates[0] === dates[dates.length - 1]) return `${first.d} ${first.month} ${first.y}`;
+  if (first.y === last.y && first.m === last.m) return `${first.d}–${last.d} ${first.month} ${first.y}`;
+  if (first.y === last.y) return `${first.d} ${first.month}–${last.d} ${last.month} ${first.y}`;
+  return `${first.d} ${first.month} ${first.y}–${last.d} ${last.month} ${last.y}`;
+}
+
+export function truncateDescription(text, max = 155) {
+  if (text.length <= max) return text;
+  const slice = text.slice(0, max - 1);
+  const lastSpace = slice.lastIndexOf(" ");
+  const cut = lastSpace > max * 0.6 ? slice.slice(0, lastSpace) : slice;
+  return cut.replace(/[,;:\s-]+$/, "") + "…";
 }
 
 function stateSlug(code) {
@@ -58,19 +102,11 @@ function byName(a, b) {
   return a.name.localeCompare(b.name);
 }
 
-const byState = new Map();
-for (const op of operators) {
-  if (!byState.has(op.state)) byState.set(op.state, []);
-  byState.get(op.state).push(op);
-}
-for (const list of byState.values()) list.sort(byName);
-const stateCodes = [...byState.keys()].sort((a, b) => STATE_NAMES[a].localeCompare(STATE_NAMES[b]));
-
-function layout({ title, description, path, depth, body, jsonLd }) {
+export function layout({ title, description, path, depth, body, jsonLd }) {
   const prefix = "../".repeat(depth);
   const canonical = siteUrl + path;
   const ld = jsonLd
-    ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
+    ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replaceAll("<", "\\u003c")}</script>`
     : "";
   return `<!DOCTYPE html>
 <html lang="en">
@@ -148,21 +184,33 @@ function factRow(label, value) {
   return `<tr><th scope="row">${esc(label)}</th><td>${shown}</td></tr>`;
 }
 
-const pages = [];
+export function build({ outDir = dist, operatorsData } = {}) {
+  const operators = operatorsData ?? JSON.parse(readFileSync(join(root, "data/operators.json"), "utf8"));
+  const byState = new Map();
+  for (const op of operators) {
+    if (!byState.has(op.state)) byState.set(op.state, []);
+    byState.get(op.state).push(op);
+  }
+  for (const list of byState.values()) list.sort(byName);
+  const stateCodes = [...byState.keys()].sort((a, b) => STATE_NAMES[a].localeCompare(STATE_NAMES[b]));
 
-const homeStates = stateCodes.map((code) => {
-  const n = byState.get(code).length;
-  return `<li><a href="states/${stateSlug(code)}.html">${esc(STATE_NAMES[code])}<span class="count">${n}</span></a></li>`;
-}).join("");
+  const pages = [];
 
-const homeCards = [...operators].sort(byName).map((op) => card(op, 0)).join("\n");
-const stateOptions = stateCodes.map((code) => `<option value="${code}">${esc(STATE_NAMES[code])}</option>`).join("");
-const typeOptions = Object.entries(TYPE_LABELS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
+  const homeStates = stateCodes.map((code) => {
+    const n = byState.get(code).length;
+    return `<li><a href="states/${stateSlug(code)}.html">${esc(STATE_NAMES[code])}<span class="count">${n}</span></a></li>`;
+  }).join("");
 
-const homeBody = `
+  const homeCards = [...operators].sort(byName).map((op) => card(op, 0)).join("\n");
+  const stateOptions = stateCodes.map((code) => `<option value="${code}">${esc(STATE_NAMES[code])}</option>`).join("");
+  const typeOptions = Object.entries(TYPE_LABELS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
+  const checkedRange = formatCheckedRange(operators);
+  const pricedTotal = operators.filter(hasPublishedPrice).length;
+
+  const homeBody = `
   <h1>Dog sledding tours and kennel rides in the United States</h1>
-  <p class="lede">A directory of operators in Alaska and the lower 48 whose own websites were live and selling tours when checked on 19–28 November 2026. Each listing records season, tour type, duration, published prices, and age or weight limits only when the operator stated them.</p>
-  <p class="note">${operators.length} operators across ${stateCodes.length} states. ${operators.filter((o) => o.priceMin != null || o.priceMax != null || (o.priceNote && /\d/.test(o.priceNote))).length} have a price on their site. Fields left blank were not published.</p>
+  <p class="lede">A directory of operators in Alaska and the lower 48 whose own websites were live and selling tours${checkedRange ? ` when checked on ${esc(checkedRange)}` : ""}. Each listing records season, tour type, duration, published prices, and age or weight limits only when the operator stated them.</p>
+  <p class="note">${operators.length} operators across ${stateCodes.length} states. ${pricedTotal} have a price on their site. Fields left blank were not published.</p>
   <h2>States</h2>
   <ul class="state-index">${homeStates}</ul>
   <h2>Filter operators</h2>
@@ -228,7 +276,7 @@ pages.push({
 for (const code of stateCodes) {
   const list = byState.get(code);
   const name = STATE_NAMES[code];
-  const priced = list.filter((o) => o.priceMin != null || (o.priceNote && /\d/.test(o.priceNote))).length;
+  const priced = list.filter(hasPublishedPrice).length;
   const body = `
     <p class="note"><a href="../index.html">All states</a></p>
     <h1>Dog sledding in ${esc(name)}</h1>
@@ -251,7 +299,7 @@ for (const op of operators) {
   const name = STATE_NAMES[op.state];
   const types = op.tourTypes.map((t) => TYPE_LABELS[t]).join(", ");
   const drive = op.driveYourOwn === true ? "Yes" : op.driveYourOwn === false ? "No — a guide drives" : "Not stated";
-  const kid = op.kidFriendly === true ? (op.kidNote || "The site says children or families can take part.") : op.kidFriendly === false ? (op.kidNote || "The site limits or excludes children.") : "Not stated";
+  const kid = formatKidText(op);
   const sources = op.sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.url)}</a> — ${esc(s.what || "operator page")} (retrieved ${esc(s.retrieved)})</li>`).join("");
   const body = `
     <p class="note"><a href="../states/${stateSlug(op.state)}.html">${esc(name)}</a> · <a href="../index.html">Directory</a></p>
@@ -272,14 +320,14 @@ for (const op of operators) {
         ${factRow("Price", esc(priceLine(op)) + (op.priceNote ? `<br>${esc(op.priceNote)}` : "") + (op.priceAsOf ? `<br><span class="meta">As of ${esc(op.priceAsOf)}, from the operator site.</span>` : ""))}
         ${factRow("Minimum age", op.minAge == null || op.minAge === "" ? null : esc(op.minAge))}
         ${factRow("Weight limit", op.weightLimit ? esc(op.weightLimit) : null)}
-        ${factRow("Children", kid === "Not stated" ? null : esc(String(kid).replaceAll("<", "")) )}
+        ${factRow("Children", kid === "Not stated" ? null : esc(kid))}
       </tbody>
     </table>
     <h2>Sources</h2>
     <ul class="sources">${sources}</ul>
     <p class="note">Summary written for this directory. Booking opens the operator’s own page. The partner slot stays empty until a specific Viator or GetYourGuide URL is added for this operator.</p>
   `;
-  const descTown = `${op.name} in ${op.town}, ${name}: ${op.summary}`.slice(0, 155);
+  const descTown = truncateDescription(`${op.name} in ${op.town}, ${name}: ${op.summary}`, 155);
   pages.push({
     file: `operators/${op.id}.html`,
     html: layout({
@@ -376,36 +424,41 @@ pages.push({
   }),
 });
 
-rmSync(dist, { recursive: true, force: true });
-mkdirSync(join(dist, "assets"), { recursive: true });
-mkdirSync(join(dist, "data"), { recursive: true });
-mkdirSync(join(dist, "states"), { recursive: true });
-mkdirSync(join(dist, "operators"), { recursive: true });
-cpSync(join(root, "src/site.css"), join(dist, "assets/site.css"));
-cpSync(join(root, "src/filters.js"), join(dist, "assets/filters.js"));
-cpSync(join(root, "data/operators.json"), join(dist, "data/operators.json"));
-writeFileSync(join(dist, ".nojekyll"), "");
+  rmSync(outDir, { recursive: true, force: true });
+  mkdirSync(join(outDir, "assets"), { recursive: true });
+  mkdirSync(join(outDir, "data"), { recursive: true });
+  mkdirSync(join(outDir, "states"), { recursive: true });
+  mkdirSync(join(outDir, "operators"), { recursive: true });
+  cpSync(join(root, "src/site.css"), join(outDir, "assets/site.css"));
+  cpSync(join(root, "src/filters.js"), join(outDir, "assets/filters.js"));
+  cpSync(join(root, "data/operators.json"), join(outDir, "data/operators.json"));
+  writeFileSync(join(outDir, ".nojekyll"), "");
 
-for (const page of pages) {
-  const out = join(dist, page.file);
-  mkdirSync(dirname(out), { recursive: true });
-  writeFileSync(out, page.html);
-}
+  for (const page of pages) {
+    const out = join(outDir, page.file);
+    mkdirSync(dirname(out), { recursive: true });
+    writeFileSync(out, page.html);
+  }
 
-const urls = [
-  "/",
-  "/how-to-choose.html",
-  "/about.html",
-  ...stateCodes.map((code) => `/states/${stateSlug(code)}.html`),
-  ...operators.map((op) => `/operators/${op.id}.html`),
-];
-const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+  const urls = [
+    "/",
+    "/how-to-choose.html",
+    "/about.html",
+    ...stateCodes.map((code) => `/states/${stateSlug(code)}.html`),
+    ...operators.map((op) => `/operators/${op.id}.html`),
+  ];
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${siteUrl}${u === "/" ? "/" : u}</loc></url>`).join("\n")}
 </urlset>
 `;
-writeFileSync(join(dist, "sitemap.xml"), sitemap);
-writeFileSync(join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
+  writeFileSync(join(outDir, "sitemap.xml"), sitemap);
+  writeFileSync(join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
 
-const priced = operators.filter((o) => o.priceMin != null || o.priceMax != null || (o.priceNote && /\d/.test(o.priceNote))).length;
-console.log(`Built ${pages.length} pages, ${operators.length} operators, ${priced} with a published price figure`);
+  return { pagesCount: pages.length, operatorsCount: operators.length, pricedCount: pricedTotal };
+}
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+  const { pagesCount, operatorsCount, pricedCount } = build();
+  console.log(`Built ${pagesCount} pages, ${operatorsCount} operators, ${pricedCount} with a published price figure`);
+}

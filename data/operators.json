@@ -3573,6 +3573,64 @@
       }
     ],
     "partnerUrl": null
+  },
+  {
+    "id": "rock-on-racing",
+    "name": "Rock On Racing",
+    "state": "AK",
+    "town": "Caswell",
+    "summary": "Rock On Racing is Matt, Casey, AddieAnn, and Thale Randall's kennel in Caswell, near mile 88 of the George Parks Highway, with a Willow mailing address. The family keeps 50 sled dogs on 43 off-grid acres. Summer guests meet the team and ride a one-mile loop on an all-terrain vehicle. In winter a guest can stand on the runners and drive, or sit in the sled while a Randall drives.",
+    "season": "No start or end month is printed. On 29 November 2026 the summer calendar listed three openings on 29 November, at 10:00 a.m., 1:00 p.m., and 4:00 p.m., marked bookable by phone, and three openings on 30 November. The winter calendar had online-bookable 10:00 a.m. to 12:00 p.m. and 1:00 p.m. to 3:00 p.m. openings on 1 December 2026. A separate tours page still says winter trips are custom and to write for information.",
+    "tourTypes": [
+      "ride-along",
+      "drive-your-own"
+    ],
+    "driveYourOwn": true,
+    "duration": "2 hours. The summer visit includes a one-mile ride on an all-terrain vehicle. The winter visit includes a 25-30 minute run. The 1 December 2026 openings run 10:00 a.m. to 12:00 p.m. and 1:00 p.m. to 3:00 p.m.",
+    "priceMin": 150,
+    "priceMax": 200,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-11-29",
+    "priceNote": "Summer two-hour ride $150 per adult. Winter two-hour experience $200 per adult. Ages 8-17 are $100 in summer and $150 in winter with a paid adult. Ages 0-7 are free with a paid adult. Both products state a two-person minimum. The page says larger groups should call and that discounts are available, and it does not print the discount. It names summer groups over 8 and winter groups over 6.",
+    "minAge": "The experiences page prices ages 0-7 and 8-17 with a paid adult. The winter booking item headline says ages 12+.",
+    "weightLimit": null,
+    "kidFriendly": true,
+    "kidNote": "Ages 0-7 are free with a paid adult, and ages 8-17 have a reduced fare with a paid adult. The winter FareHarbor item headline says ages 12+. On the 1 December 2026 openings the only customer type returned was Adult, noted as ages 18+, with a prototype minimum age of 12.",
+    "bookingUrl": "https://fareharbor.com/embeds/book/rockonracing/?full-items=yes",
+    "website": "https://rockonracing.com/",
+    "sources": [
+      {
+        "url": "https://rockonracing.com/sled-dog-experiences",
+        "retrieved": "2026-11-29",
+        "what": "Summer two-hour ride $150 per adult with a one-mile all-terrain-vehicle run, winter two-hour experience $200 per adult with a 25-30 minute run where the guest can mush or ride, ages 8-17 and 0-7 fares, two-person minimum"
+      },
+      {
+        "url": "https://rockonracing.com/",
+        "retrieved": "2026-11-29",
+        "what": "Randall family kennel in Caswell near mile 88 of the Parks Highway, 50 sled dogs on 43 acres, Willow mailing address"
+      },
+      {
+        "url": "https://rockonracing.com/tours-%26-activities",
+        "retrieved": "2026-11-29",
+        "what": "Tours page still says winter dog mushing is custom and to contact the kennel, and that a free kennel visit at Alpine Creek Lodge is with Rock On Racing's dogs"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/rockonracing/items/633796/",
+        "retrieved": "2026-11-29",
+        "what": "Winter Sled Dog Experience item headline is Ages 12+, 2 hours, you mush your own team"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/rockonracing/items/633796/availabilities/date/2026-12-01/",
+        "retrieved": "2026-11-29",
+        "what": "Online-bookable winter openings on 1 December 2026 at 10:00 a.m. to 12:00 p.m. and 1:00 p.m. to 3:00 p.m., not sold out, bookable capacity 6 with none reserved. Each opening's only customer type is Adult, note Ages 18+, prototype minimum age 12"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/rockonracing/items/633749/availabilities/date/2026-11-29/",
+        "retrieved": "2026-11-29",
+        "what": "Summer openings on 29 November 2026 at 10:00 a.m., 1:00 p.m., and 4:00 p.m., not sold out, bookable by phone rather than online"
+      }
+    ],
+    "partnerUrl": null
   }
 
 ]

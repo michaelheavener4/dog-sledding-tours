@@ -193,29 +193,34 @@
     "state": "AK",
     "town": "Fairbanks",
     "summary": "Arctic Dog Adventure Co. in the Fairbanks area sells small-group day trips and multi-day trips on which guests drive their own Siberian husky team. Day trips are listed as a half day or a full day in winter.",
-    "season": "Half-day tours November\u2013March. Full-day tours December\u2013March. Multi-day trips are also described.",
+    "season": "Half-day tours November\u2013March. Full-day tours December\u2013March. The winter page lists 2027 multi-day dates of February 16\u201318, March 1\u20135, March 22\u201326, and April 3\u20139.",
     "tourTypes": [
       "drive-your-own",
       "overnight"
     ],
     "driveYourOwn": true,
-    "duration": "Half day 3 hours. Full day 6 hours. Multi-day length is not given as a single number on the homepage.",
-    "priceMin": null,
-    "priceMax": null,
-    "priceBasis": null,
-    "priceAsOf": null,
-    "priceNote": null,
+    "duration": "Half day about 3 hours and about 6 miles. Full day about 6 hours and about 15 miles. Multi-day length is given per trip, from 3 to 7 days.",
+    "priceMin": 499,
+    "priceMax": 799,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-12-01",
+    "priceNote": "Half-day drive-your-own tour starting at $499 per person. Full-day starting at $799 per person. Private half day starting at $1,996 for up to 4 people. Private full day starting at $3,196 for up to 4 people. 2027 multi-day trips, per person: Arctic Prep Camp February 16\u201318 $5,299; Aurora Safari March 1\u20135 $8,499; Aurora Safari II March 22\u201326 $8,499; Cache Mountain Crossing April 3\u20139 $10,999. A 2028 Arctic Basecamp on April 24\u201328 is listed at $14,999 per person, and other 2028 trips repeat the 2027 multi-day rates with dates still TBA. The band uses the day-tour per-person starting rates.",
     "minAge": null,
     "weightLimit": null,
     "kidFriendly": null,
     "kidNote": null,
-    "bookingUrl": "https://www.arcticdogco.com/",
+    "bookingUrl": "https://www.arcticdogco.com/winter-tours",
     "website": "https://www.arcticdogco.com/",
     "sources": [
       {
         "url": "https://www.arcticdogco.com/",
         "retrieved": "2026-11-19",
         "what": "Day-trip lengths, season months, and drive-your-own description"
+      },
+      {
+        "url": "https://www.arcticdogco.com/winter-tours",
+        "retrieved": "2026-12-01",
+        "what": "Half-day from $499 and full-day from $799 per person, private day totals, and 2027 multi-day dates and per-person rates"
       }
     ],
     "partnerUrl": null
@@ -613,16 +618,16 @@
       "ride-along"
     ],
     "driveYourOwn": true,
-    "duration": "Side-by-side note: eight dogs on a 6-mile trail. A single clock time for the snow tour was not on the homepage.",
-    "priceMin": null,
-    "priceMax": null,
-    "priceBasis": null,
-    "priceAsOf": null,
-    "priceNote": null,
+    "duration": "Side-by-side note: eight dogs on a 6-mile trail. Tagsled and group snow tours: about 1 hour 20 minutes with the guide, about 1 hour on a 5.5-mile trail.",
+    "priceMin": 195,
+    "priceMax": 295,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-12-01",
+    "priceNote": "Tagsled tour: $295 each for ages 9 and up, $195 each for ages 3\u20138, for 2\u20134 people. Group tour: $195 each for ages 9 and up, $150 each for ages 3\u20138. Private group tour $1,100 for up to 6 people. Parties of 10 or more, or two private group tours, add a 15 percent auto-gratuity after the tour. The band uses the adult per-person rates. No season year is printed on the tours page.",
     "minAge": null,
-    "weightLimit": null,
-    "kidFriendly": null,
-    "kidNote": "The homepage says the operation can suit a small family or a larger party. A minimum age was not on the pages read.",
+    "weightLimit": "Tagsled tour: 600 lb for the party of 2\u20134 people",
+    "kidFriendly": true,
+    "kidNote": "The tours page publishes fares for ages 3\u20138 and for ages 9 and up. It does not state a minimum age as a rule. A tagsled party can include one small child with up to three adults, or two small children with two adults.",
     "bookingUrl": "https://www.alpineadventuresdogsledding.com/reservations",
     "website": "https://www.alpineadventuresdogsledding.com/",
     "sources": [
@@ -635,6 +640,11 @@
         "url": "https://www.alpineadventuresdogsledding.com/reservations",
         "retrieved": "2026-11-19",
         "what": "Peak-season months and cancellation rules; no dollar rates on the page text"
+      },
+      {
+        "url": "https://www.alpineadventuresdogsledding.com/tours",
+        "retrieved": "2026-12-01",
+        "what": "Tagsled adult fare $295 and ages 3\u20138 $195, group adult $195 and ages 3\u20138 $150, private group tour $1,100, 600 lb tagsled limit, and 5.5-mile trail time"
       }
     ],
     "partnerUrl": null
@@ -3631,6 +3641,64 @@
       }
     ],
     "partnerUrl": null
+  },
+  {
+    "id": "firewalker-kennel",
+    "name": "Firewalker Kennel",
+    "state": "AK",
+    "town": "North Pole",
+    "summary": "Firewalker Kennel in North Pole, run by Oliver and Maria Rammersbach, keeps Alaskan Malamutes about 12 miles east of Fairbanks. Guests can take a guided sled ride with a kennel visit, or a longer hands-on session in which they harness and drive a team.",
+    "season": "Kennel tours are listed as available year round. Short rides, long rides, and the mushing school are listed daily from 9 a.m. to 6 p.m. A winter start and end date is not printed.",
+    "tourTypes": [
+      "ride-along",
+      "drive-your-own",
+      "kennel-tour"
+    ],
+    "driveYourOwn": true,
+    "duration": "Short tour 1 hour. Long tour 1 hour. Mushing school 3 hours. The kennel-only visit does not state a length.",
+    "priceMin": 50,
+    "priceMax": 295,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-12-01",
+    "priceNote": "Kennel tour $50 per person, listed year round. Short tour $110 per person, plus $50 per person when a guest has the sled alone. Mushing school $295 per person. The long-tour page prints $160 next to \"2 persons/sled + guide\" and $65 as an additional charge for a solo person, and it does not label those two figures per person. The band uses the per-person rates.",
+    "minAge": null,
+    "weightLimit": null,
+    "kidFriendly": null,
+    "kidNote": null,
+    "bookingUrl": "https://www.firewalkerkennel.com/10-090-44.html",
+    "website": "https://www.firewalkerkennel.com/",
+    "sources": [
+      {
+        "url": "https://www.firewalkerkennel.com/00-100-44.html",
+        "retrieved": "2026-12-01",
+        "what": "Oliver and Maria Rammersbach, Firewalker Kennel, North Pole, Alaska"
+      },
+      {
+        "url": "https://www.firewalkerkennel.com/10-121-44.html",
+        "retrieved": "2026-12-01",
+        "what": "Kennel tours $50 per person year round, and the kennel is 12 miles east of Fairbanks in North Pole"
+      },
+      {
+        "url": "https://www.firewalkerkennel.com/10-101-44.html",
+        "retrieved": "2026-12-01",
+        "what": "One-hour short tour $110 per person, plus $50 per person for a solo sled, daily 9 a.m. to 6 p.m."
+      },
+      {
+        "url": "https://www.firewalkerkennel.com/10-120-44.html",
+        "retrieved": "2026-12-01",
+        "what": "One-hour guided long tour, $160 printed for two persons per sled plus a guide, and $65 additional for a solo person"
+      },
+      {
+        "url": "https://www.firewalkerkennel.com/10-104-44.html",
+        "retrieved": "2026-12-01",
+        "what": "Three-hour mushing school at $295 per person, with the guest harnessing and driving"
+      },
+      {
+        "url": "https://www.firewalkerkennel.com/10-090-44.html",
+        "retrieved": "2026-12-01",
+        "what": "Tours index linking the short ride, long ride, and mushing school"
+      }
+    ],
+    "partnerUrl": null
   }
-
 ]

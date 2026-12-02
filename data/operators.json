@@ -114,11 +114,11 @@
     ],
     "driveYourOwn": true,
     "duration": "About 2 hours at the kennel with about 45 minutes on the trail for the dryland and winter visits.",
-    "priceMin": null,
-    "priceMax": null,
-    "priceBasis": null,
-    "priceAsOf": null,
-    "priceNote": null,
+    "priceMin": 169,
+    "priceMax": 220,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-12-02",
+    "priceNote": "Booking-calendar headlines: summer dryland mushing starts at $169 per person, and winter mushing starts at $220 per person. Neither headline prints a higher ceiling. On 2 December 2026 a winter opening on 20 December 2026, 10:30 a.m. to 1:00 p.m., was marked bookable. That opening lists adult (ages 15+), child (ages 6-14), and infant (ages 0-5) categories and does not print a separate dollar amount for them.",
     "minAge": "6 years to ride; ages 6\u201314 ride only and do not drive",
     "weightLimit": null,
     "kidFriendly": true,
@@ -145,6 +145,21 @@
         "url": "https://sleddogtours.com/faq/",
         "retrieved": "2026-11-19",
         "what": "Child ages and driving rules"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/aksleddogtours/items/152935/",
+        "retrieved": "2026-12-02",
+        "what": "Summer dryland mushing headline starts at $169 per person, 2.5 hours, all ages. The item text says a 2-hour visit with a 45-minute cart mush and that guests drive"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/aksleddogtours/items/152979/",
+        "retrieved": "2026-12-02",
+        "what": "Winter mushing headline starts at $220 per person, 2 hours, all ages. The item text says a 45-minute mush and that guests drive"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/aksleddogtours/items/152979/availabilities/2058096226/",
+        "retrieved": "2026-12-02",
+        "what": "Bookable winter opening on 20 December 2026 from 10:30 a.m. to 1:00 p.m., with adult ages 15+, child ages 6-14, and infant ages 0-5, and no separate dollar amount on those categories"
       }
     ],
     "partnerUrl": null
@@ -407,24 +422,24 @@
     "name": "Last Frontier Mushing Co-op",
     "state": "AK",
     "town": "Fairbanks",
-    "summary": "Last Frontier Mushing Co-op in Fairbanks lists winter mushing tours, summer kennel-and-cart visits, and fall cart rides. The homepage menu names 30-minute, 1.5-hour, and 2-hour products. Dollar prices were not on the pages read.",
-    "season": "Winter, summer, and fall products are listed, so the operation presents itself as year-round. Exact snow dates were not on the welcome page.",
+    "summary": "Last Frontier Mushing Co-op in Fairbanks sells winter sled rides on the Yukon Quest trail, a summer kennel visit with a short cart ride, and fall cart rides. A guide drives. The site says guests ride in the sled and that the kennel does not offer mushing lessons.",
+    "season": "Winter sled rides December 1\u2013March 31. Fall cart rides September\u2013November. The summer kennel-and-cart page does not print a month range.",
     "tourTypes": [
       "ride-along",
       "kennel-tour"
     ],
-    "driveYourOwn": null,
-    "duration": "Menu names a 30-minute mush, a 1.5-hour day mush, a 2-hour aurora mush, and 1.5- and 2-hour cart rides.",
-    "priceMin": null,
-    "priceMax": null,
-    "priceBasis": null,
-    "priceAsOf": null,
-    "priceNote": null,
+    "driveYourOwn": false,
+    "duration": "The 30-minute winter visit is about 45 minutes on site, with 25\u201330 minutes and 3.5 miles on the trail. The 1.5-hour winter ride is 7 miles, with 45\u201355 minutes on the trail. The aurora visit is 2 hours, with about 30 minutes and 4 miles on the trail. The summer kennel-and-cart visit is 1 hour, with about 10 minutes and a quarter mile on the trail. Fall cart rides are 1.5 hours (25\u201355 minutes on the trail) or 2 hours (1\u20131.5 hours and 4\u20138 miles).",
+    "priceMin": 95,
+    "priceMax": 225,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-12-02",
+    "priceNote": "Summer kennel and cart ride: adults $95, children $85, lap child free. Winter 30-minute visit: adults $155 and ages 3\u20138 $155, lap child ages 0\u20132 free. Winter 1.5-hour ride: adults $185, ages 3\u20138 $155, lap child free. Fall 1.5-hour cart: adults $165, ages 3\u20138 $135, lap child free. Fall 2-hour evening cart: adults $200, ages 3\u20138 $150, lap child free. Aurora mush: adults $225, ages 8\u201312 $175, toddler by permission. Winter sleds are limited to 400 pounds. Transportation is not included. The band uses the adult rates.",
     "minAge": null,
-    "weightLimit": null,
-    "kidFriendly": null,
-    "kidNote": null,
-    "bookingUrl": "https://www.themushingcoop.com/",
+    "weightLimit": "400 pounds per sled on the winter rides",
+    "kidFriendly": true,
+    "kidNote": "Winter and fall pages price children ages 3\u20138, and lap children ages 0\u20132 ride free. The aurora ride prices ages 8\u201312 and says a toddler comes only by permission. The summer page says the visit is for families with kids of all ages.",
+    "bookingUrl": "https://fareharbor.com/embeds/book/themushingcoop/?full-items=yes",
     "website": "https://www.themushingcoop.com/",
     "sources": [
       {
@@ -436,6 +451,41 @@
         "url": "https://www.themushingcoop.com/welcome",
         "retrieved": "2026-11-19",
         "what": "Fairbanks address at 265 Gettinger Road"
+      },
+      {
+        "url": "https://www.themushingcoop.com/halfhour-mush",
+        "retrieved": "2026-12-02",
+        "what": "Winter 30-minute visit adults $155 and ages 3-8 $155, lap child ages 0-2 free, December 1-March 31, 400 lb sled, guide drives, about 45 minutes on site with 25-30 minutes and 3.5 miles on the trail"
+      },
+      {
+        "url": "https://www.themushingcoop.com/winter/day-mush",
+        "retrieved": "2026-12-02",
+        "what": "Winter 1.5-hour ride adults $185, ages 3-8 $155, lap child free, December 1-March 31, 400 lb sled, 7 miles with 45-55 minutes on the trail"
+      },
+      {
+        "url": "https://www.themushingcoop.com/winter/aurora-mush",
+        "retrieved": "2026-12-02",
+        "what": "Aurora mush adults $225, ages 8-12 $175, toddler by permission, December 1-March 31, 2 hours with about 30 minutes and 4 miles on the trail, 400 lb sled"
+      },
+      {
+        "url": "https://www.themushingcoop.com/summer/day-tour-mushing-demo",
+        "retrieved": "2026-12-02",
+        "what": "Summer kennel and cart ride adults $95, children $85, lap child free, 1 hour with about 10 minutes and a quarter mile on the trail. No month range is printed"
+      },
+      {
+        "url": "https://www.themushingcoop.com/fall/cart-ride",
+        "retrieved": "2026-12-02",
+        "what": "Fall 1.5-hour cart ride adults $165, ages 3-8 $135, lap child free, September-November, 25-55 minutes on the trail"
+      },
+      {
+        "url": "https://www.themushingcoop.com/fall/evening-cart-ride",
+        "retrieved": "2026-12-02",
+        "what": "Fall 2-hour evening cart ride adults $200, ages 3-8 $150, lap child free, September-November, 1-1.5 hours and 4-8 miles on the trail"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/themushingcoop/items/65869/availabilities/date/2026-12-15/",
+        "retrieved": "2026-12-02",
+        "what": "Three bookable 1-hour day-mush openings on 15 December 2026, at 10:00 a.m., 12:00 p.m., and 2:00 p.m."
       }
     ],
     "partnerUrl": null
@@ -3697,6 +3747,54 @@
         "url": "https://www.firewalkerkennel.com/10-090-44.html",
         "retrieved": "2026-12-01",
         "what": "Tours index linking the short ride, long ride, and mushing school"
+      }
+    ],
+    "partnerUrl": null
+  },
+  {
+    "id": "iniakuk-lake-wilderness-lodge",
+    "name": "Iniakuk Lake Wilderness Lodge",
+    "state": "AK",
+    "town": "Iniakuk Lake",
+    "summary": "Iniakuk Lake Wilderness Lodge is a fly-in lodge on Iniakuk Lake in the Brooks Range, about 220 miles north of Fairbanks and north of the Arctic Circle. Winter bookings are guided dog-sled stays of three to five nights. Each trip starts with a mushing school so guests can drive their own team, then mush from the lodge or continue into Gates of the Arctic National Park. The lodge takes one group at a time.",
+    "season": "Dog-sled trips run February 20\u2013April 10. The rates PDF linked from the winter page is titled 2027. Summer dates on that sheet, June 20\u2013September 5, are lodge trips and do not include a dog-sled fare.",
+    "tourTypes": [
+      "drive-your-own",
+      "overnight"
+    ],
+    "driveYourOwn": true,
+    "duration": "3, 4, or 5 nights. Lodge-based trips include a few hours of mushing each day. The 5-night Gates of the Arctic expedition is described as 20\u201330 miles a day.",
+    "priceMin": 11995,
+    "priceMax": 21995,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-12-02",
+    "priceNote": "3-night dog mushing and aurora viewing $11,995 per person. 4-night $14,500. 5-night $17,400. 5-night with a photographer $21,395. 5-night Gates of the Arctic expedition $21,995. Rates are per person, double occupancy, with a two-person minimum, and include lodging, meals, a guide, and round-trip air from Fairbanks. The band uses those dog-sled package rates.",
+    "minAge": "Remote facilities are not suitable for children under seven",
+    "weightLimit": null,
+    "kidFriendly": false,
+    "kidNote": "The rates sheet says remote facilities are not suitable for children under seven. The dog-mushing page says the trips are for every age and fitness level.",
+    "bookingUrl": "https://gofarnorth.com/winter/",
+    "website": "https://gofarnorth.com/",
+    "sources": [
+      {
+        "url": "https://gofarnorth.com/",
+        "retrieved": "2026-12-02",
+        "what": "Fly-in lodge on Iniakuk Lake, 220 miles north of Fairbanks, with winter trips that include dog mushing from February 20 to April 10"
+      },
+      {
+        "url": "https://gofarnorth.com/winter/",
+        "retrieved": "2026-12-02",
+        "what": "Dog-sled season February 20 to April 10, groups of 2 to 6, guests learn to drive their own team, and a link to the rates PDF"
+      },
+      {
+        "url": "https://gofarnorth.com/avada_portfolio/dog-mushing/",
+        "retrieved": "2026-12-02",
+        "what": "3- to 5-day guided dog-sled trips with a mushing school, based at the lodge or continuing into Gates of the Arctic"
+      },
+      {
+        "url": "https://gofarnorth.com/wp-content/uploads/2026/11/Iniakuk-Lodge-Rates-2027.pdf",
+        "retrieved": "2026-12-02",
+        "what": "2027 rates PDF: dog-mushing packages from $11,995 to $21,995 per person, February 20-April 10, lodging meals guide and air included, not suitable for children under seven"
       }
     ],
     "partnerUrl": null

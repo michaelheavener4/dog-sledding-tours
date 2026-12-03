@@ -278,23 +278,23 @@
     "name": "Chena Hot Springs Dog Sledding",
     "state": "AK",
     "town": "Chena Hot Springs",
-    "summary": "Chena Hot Springs Resort sells a short winter dog sled ride that meets at the dog yard. The published fare is in effect through 20 April 2027, with a higher rate for passengers over 250 pounds.",
-    "season": "Typically mid-November through early April, when there is enough snow. The resort also says the second week of November through the first or second week of April.",
+    "summary": "Chena Hot Springs Resort sells a short winter dog sled ride that meets at the dog yard, a year-round kennel tour, and a summer ride on a motor-assisted ATV that the sled dogs pull. The winter sled fare runs through 20 April 2027, with a higher rate for passengers over 250 pounds.",
+    "season": "Winter sled when there is enough snow, typically the second week of November through the first or second week of April. The kennel tour is listed year-round. The dog ATV tour is listed as a summer activity.",
     "tourTypes": [
       "ride-along",
       "kennel-tour"
     ],
     "driveYourOwn": false,
-    "duration": "About 20 minutes on a scenic 1.5-mile trail, plus time to meet the dogs after the ride.",
-    "priceMin": 75,
+    "duration": "Winter sled about 20 minutes on a 1.5-mile trail. Kennel tour 40 minutes. Summer dog ATV tour 30 minutes.",
+    "priceMin": 25,
     "priceMax": 150,
     "priceBasis": "per-person",
-    "priceAsOf": "2026-11-19",
-    "priceNote": "$75 per person at 250 pounds or under, and $150 per person over 250 pounds. The page says this pricing is valid until 4/20/27. A separate $125 aurora viewing tour on the same page is not a dog sled ride.",
-    "minAge": "2+",
-    "weightLimit": "Rate changes above 250 pounds per person",
+    "priceAsOf": "2026-12-03",
+    "priceNote": "Winter sled: $75 per person at 250 pounds or under, and $150 per person over 250 pounds, valid until 4/20/27. Kennel tour: adults $25 and children $15. Summer dog ATV tour: $65 per person. Aurora Dogealis ATV husky night tour: $145 per person. The band uses the adult kennel-tour rate and the over-250-pound sled rate. A $125 aurora viewing tour on the activities list is not a dog sled ride.",
+    "minAge": "2+ on the winter sled; 5+ on the summer dog ATV; 6+ on the kennel tour",
+    "weightLimit": "Sled rate changes above 250 pounds per person",
     "kidFriendly": true,
-    "kidNote": "Minimum age is listed as 2+.",
+    "kidNote": "The winter sled lists a minimum age of 2+ and says children must be with an adult. The kennel tour publishes a child rate and a minimum age of 6+.",
     "bookingUrl": "https://www.chenahotsprings.com/dog-sledding/",
     "website": "https://www.chenahotsprings.com/dog-sledding/",
     "sources": [
@@ -302,6 +302,16 @@
         "url": "https://www.chenahotsprings.com/dog-sledding/",
         "retrieved": "2026-11-19",
         "what": "$75/$150 rates through 4/20/27, age 2+, duration, and season"
+      },
+      {
+        "url": "https://www.chenahotsprings.com/dog-sledding/",
+        "retrieved": "2026-12-03",
+        "what": "Winter sled still $75 at 250 pounds or under and $150 over 250 pounds, valid until 4/20/27, age 2+, about 20 minutes on a 1.5-mile trail"
+      },
+      {
+        "url": "https://www.chenahotsprings.com/topic/activities/",
+        "retrieved": "2026-12-03",
+        "what": "Year-round kennel tour adults $25 and children $15, age 6+, 40 minutes; summer dog ATV tour $65, age 5+, 30 minutes; Aurora Dogealis ATV husky night tour $145, 40 minutes"
       }
     ],
     "partnerUrl": null
@@ -3795,6 +3805,54 @@
         "url": "https://gofarnorth.com/wp-content/uploads/2026/11/Iniakuk-Lodge-Rates-2027.pdf",
         "retrieved": "2026-12-02",
         "what": "2027 rates PDF: dog-mushing packages from $11,995 to $21,995 per person, February 20-April 10, lodging meals guide and air included, not suitable for children under seven"
+      }
+    ],
+    "partnerUrl": null
+  },
+  {
+    "id": "north-star-dog-mushing",
+    "name": "North Star Dog Mushing Co.",
+    "state": "AK",
+    "town": "Fairbanks",
+    "summary": "North Star Dog Mushing Co. sells a one-hour tour that meets the dog team at Ivory Jack's restaurant in the Goldstream valley. Guests ride a six-seat side-by-side with the dogs, stop for photos, and visit the racing kennel. The same kennel also guides at Rod's Alaskan Guide Service and Borealis Basecamp, and in March at Iniakuk Lake Wilderness Lodge; those rides are booked with those businesses.",
+    "season": "The booking calendar had open times on 3 December 2026. The tours page says the Fairbanks side-by-side tours also run in summer and fall.",
+    "tourTypes": [
+      "ride-along",
+      "kennel-tour"
+    ],
+    "driveYourOwn": false,
+    "duration": "1 hour.",
+    "priceMin": 100,
+    "priceMax": 100,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-12-03",
+    "priceNote": "The scheduler prices the Ivory Jack's tour at $100 per adult. Each added adult is another $100. Children under 6 are $0. A booking is private and limited to 5 people. Gift vouchers are $100, $200, and $500 for one, two, and five adults.",
+    "minAge": "3 years",
+    "weightLimit": null,
+    "kidFriendly": true,
+    "kidNote": "Children 6 and under are free and must be with an adult. Children under 3 are not taken.",
+    "bookingUrl": "https://www.northstardogmushing.com/booking",
+    "website": "https://www.northstardogmushing.com/",
+    "sources": [
+      {
+        "url": "https://www.northstardogmushing.com/",
+        "retrieved": "2026-12-03",
+        "what": "Now booking Goldstream tours that meet the dog team at Ivory Jack's and include a kennel visit"
+      },
+      {
+        "url": "https://www.northstardogmushing.com/tours",
+        "retrieved": "2026-12-03",
+        "what": "Fairbanks side-by-side tours in summer and fall; winter rides also given at Rod's Alaskan Guide Service and Borealis Basecamp; March at Iniakuk Lake Wilderness Lodge"
+      },
+      {
+        "url": "https://www.northstardogmushing.com/booking",
+        "retrieved": "2026-12-03",
+        "what": "Private tours, a limit of 5 people in Fairbanks, children 6 and under free with an adult, and children under 3 not taken"
+      },
+      {
+        "url": "https://app.acuityscheduling.com/schedule.php?owner=32759060&appointmentType=78113099",
+        "retrieved": "2026-12-03",
+        "what": "Open times on 3 December 2026 at 10:00 a.m., 11:00 a.m., noon, 1:00 p.m. through 8:00 p.m. on the hour, and 11:00 p.m. Alaska time, at $100 per adult, with added adults at $100 and children under 6 at $0"
       }
     ],
     "partnerUrl": null

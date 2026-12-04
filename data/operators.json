@@ -539,31 +539,36 @@
     "name": "Susitna Sled Dog Adventures",
     "state": "AK",
     "town": "Talkeetna",
-    "summary": "Susitna Sled Dog Adventures runs winter sled tours from a family kennel at 17930 Montana Creek Road in Talkeetna. Classic and night tours are guide-driven, with a chance to switch between sitting and standing. A half-day product can be booked as guided or drive-your-own.",
-    "season": "The winter tour page does not print calendar start and end dates.",
+    "summary": "Susitna Sled Dog Adventures runs winter sled tours from a family kennel at 17930 Montana Creek Road in Talkeetna. Classic and night tours are guide-driven, with a chance to switch between sitting and standing. A half-day product can be booked as guided or drive-your-own. In summer the same kennel sells a yard visit, a walk with the dogs, and a guided dryland ride on a five-passenger rig.",
+    "season": "The winter tour page and the summer page do not print calendar start and end dates.",
     "tourTypes": [
       "ride-along",
       "drive-your-own",
       "kennel-tour"
     ],
     "driveYourOwn": true,
-    "duration": "Classic and night visits about 2 hours total, with about 1 hour on the trail (classic about 6.5 miles). Half day about 4 hours, with 2.5\u20133 hours of mushing.",
-    "priceMin": 199,
+    "duration": "Classic and night visits about 2 hours total, with about 1 hour on the trail (classic about 6.5 miles). Half day about 4 hours, with 2.5\u20133 hours of mushing. Summer kennel tour about 1\u20131.5 hours. Kennel tour and dog walk about 1.5\u20132 hours. Dryland ride about 1.5\u20132 hours. The summer page also says an average visit is about 1\u20132 hours.",
+    "priceMin": 79,
     "priceMax": 650,
     "priceBasis": "per-person",
-    "priceAsOf": "2026-11-19",
-    "priceNote": "Classic: $199 adult, $169 child. Night: $239 adult, $199 child. Half day, guided or drive-your-own: $450\u2013$650 adult. A longer cabin itinerary is described on the same page without a separate labeled rate. An optional snowmachine add-on is $400 per person.",
+    "priceAsOf": "2026-12-04",
+    "priceNote": "Summer kennel tour: $79 adult, $55 child. Kennel tour and dog walk: $99 adult, $69 child. Dryland ride: $189 adult, $149 child. Winter classic: $199 adult, $169 child. Night: $239 adult, $199 child. Half day, guided or drive-your-own: $450\u2013$650 adult. A longer cabin itinerary is described on the winter page without a separate labeled rate. An optional snowmachine add-on is $400 per person. The band uses the lowest and highest published adult rates.",
     "minAge": "2 years",
     "weightLimit": null,
     "kidFriendly": true,
-    "kidNote": "Children must be at least 2 because of insurance rules. One person in the group must be able to stand and balance on the sled.",
+    "kidNote": "Children must be at least 2 because of insurance rules. One person in the group must be able to stand and balance on the winter sled. The summer page says the kennel visit is not recommended for very small children, and that the dog walk is not recommended for small children.",
     "bookingUrl": "https://susitnasleddogs.com/winter-tour/",
     "website": "https://susitnasleddogs.com/",
     "sources": [
       {
         "url": "https://susitnasleddogs.com/winter-tour/",
-        "retrieved": "2026-11-19",
-        "what": "Classic, night, and half-day prices, ages, and Talkeetna location"
+        "retrieved": "2026-12-04",
+        "what": "Classic, night, and half-day adult and child fares still $199, $169, $239, $199, and $450\u2013$650, plus the $400 snowmachine add-on"
+      },
+      {
+        "url": "https://susitnasleddogs.com/summer-tours/",
+        "retrieved": "2026-12-04",
+        "what": "Summer kennel tour $79 adult and $55 child, dog walk $99 and $69, dryland ride $189 and $149, age 2 minimum, and the summer durations"
       }
     ],
     "partnerUrl": null
@@ -3853,6 +3858,44 @@
         "url": "https://app.acuityscheduling.com/schedule.php?owner=32759060&appointmentType=78113099",
         "retrieved": "2026-12-03",
         "what": "Open times on 3 December 2026 at 10:00 a.m., 11:00 a.m., noon, 1:00 p.m. through 8:00 p.m. on the hour, and 11:00 p.m. Alaska time, at $100 per adult, with added adults at $100 and children under 6 at $0"
+      }
+    ],
+    "partnerUrl": null
+  },
+  {
+    "id": "wild-raven-tours",
+    "name": "Wild Raven Tours",
+    "state": "AK",
+    "town": "Talkeetna",
+    "summary": "Wild Raven Tours sells a two-hour dog sled ride in Talkeetna that Battle Dawgs leads. The tour page lists the meeting point as 36901 S Sawyer's Shady Street. Guests gear up, ride while the team runs, and then spend time with the dogs. The same company also sells snowmobile trips; the sled ride is its own product.",
+    "season": null,
+    "tourTypes": [
+      "ride-along",
+      "kennel-tour"
+    ],
+    "driveYourOwn": false,
+    "duration": "2 hours.",
+    "priceMin": null,
+    "priceMax": null,
+    "priceBasis": "unspecified",
+    "priceAsOf": "2026-12-04",
+    "priceNote": "The tour page says the price starts at $152. A $161 amount is shown struck through beside it. The page does not say whether that figure is per person. The group size on the tour page is 1 to 6. The product offer is marked in stock.",
+    "minAge": null,
+    "weightLimit": "275 pounds maximum rider weight",
+    "kidFriendly": true,
+    "kidNote": "Children are welcome with an adult. The page says young children can ride on a parent's lap, and that direct interaction with the dogs may be limited for very young children. No minimum age is printed.",
+    "bookingUrl": "https://wildravenalaska.com/product/talkeetna-luxury-wilderness-escape",
+    "website": "https://wildravenalaska.com/",
+    "sources": [
+      {
+        "url": "https://wildravenalaska.com/product/talkeetna-luxury-wilderness-escape",
+        "retrieved": "2026-12-04",
+        "what": "Two-hour ride led by Battle Dawgs, kennel time after the ride, price starts at $152 with $161 struck through, in-stock offer, group of 1 to 6, meeting point on Sawyer's Shady Street, 275-pound rider limit, and lap-child note"
+      },
+      {
+        "url": "https://wildravenalaska.com/",
+        "retrieved": "2026-12-04",
+        "what": "Talkeetna company selling the Denali View dog sled tour separately from its snowmobile trips"
       }
     ],
     "partnerUrl": null

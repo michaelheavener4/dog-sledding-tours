@@ -2909,25 +2909,25 @@
     "name": "Happy Trails Kennel",
     "state": "AK",
     "town": "Big Lake",
-    "summary": "Happy Trails Kennel in Big Lake is Martin Buser\u2019s racing yard. Guided visits include a film, a trail talk, a short demonstration of a team pulling an ATV, and time with puppies. The same site says winter dog sled rides and learn-to-mush sessions run from mid-November to mid-April when the weather allows. The pages do not print a fare.",
-    "season": "Winter dog sled rides or learn-to-mush, mid-November to mid-April, depending on the weather. Summer kennel tours at 2:00 p.m. on Tuesdays, Thursdays, Fridays, and Saturdays.",
+    "summary": "Happy Trails Kennel in Big Lake is Martin Buser's racing yard. Guided visits include a film, a trail talk, a short demonstration of a team pulling an ATV, and time with puppies. Winter dog sled rides and learn-to-mush sessions are on the booking calendar. Those booking items print ages and lengths and do not print a fare.",
+    "season": "Winter dog sled rides or learn-to-mush, mid-November to mid-April, depending on the weather. On 5 December 2026 the dog sled ride calendar listed bookable times at 10:00 a.m., noon, and 2:00 p.m. on 20 December 2026, and learn-to-mush listed 9:30 a.m. and 2:30 p.m. that day. None of those slots was marked sold out. Summer kennel tours at 2:00 p.m. on Tuesdays, Thursdays, Fridays, and Saturdays.",
     "tourTypes": [
       "kennel-tour",
       "ride-along",
       "drive-your-own"
     ],
     "driveYourOwn": true,
-    "duration": "The demonstration is a short loop. A winter ride length is not printed.",
+    "duration": "Dog sled ride up to 2 hours. Learn to mush up to 3 hours. Summer kennel tour 1.5 hours. The visit page still describes the yard demonstration as a short loop.",
     "priceMin": null,
     "priceMax": null,
     "priceBasis": null,
     "priceAsOf": null,
     "priceNote": null,
-    "minAge": null,
+    "minAge": "3 years on the dog sled ride; 16 years on learn to mush",
     "weightLimit": null,
-    "kidFriendly": null,
-    "kidNote": null,
-    "bookingUrl": "https://buserdog.com/visit",
+    "kidFriendly": true,
+    "kidNote": "The dog sled ride headline says ages 3+. That item's customer types are adults ages 13+ and children ages 3-12. Learn to mush says ages 16+. No child fare is printed.",
+    "bookingUrl": "https://fareharbor.com/embeds/book/buserdog/?full-items=yes",
     "website": "https://buserdog.com/",
     "sources": [
       {
@@ -2939,6 +2939,21 @@
         "url": "https://buserdog.com/visit",
         "retrieved": "2026-11-23",
         "what": "Big Lake kennel visit, ATV demonstration, summer 2:00 p.m. tour days, and the mid-November to mid-April winter window"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/buserdog/items/",
+        "retrieved": "2026-12-05",
+        "what": "Dog sled ride headline Ages 3+ and up to 2 hours; learn to mush headline drive your own team, ages 16+, up to 3 hours; summer kennel tour 1.5 hours. None of the items prints a dollar amount"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/buserdog/items/552941/availabilities/date/2026-12-20/",
+        "retrieved": "2026-12-05",
+        "what": "Dog sled ride times on 20 December 2026 at 10:00 a.m., noon, and 2:00 p.m., bookable and not sold out. Adult ages 13+ and child ages 3-12"
+      },
+      {
+        "url": "https://fareharbor.com/api/v1/companies/buserdog/items/553037/availabilities/date/2026-12-20/",
+        "retrieved": "2026-12-05",
+        "what": "Learn to mush times on 20 December 2026 at 9:30 a.m. and 2:30 p.m., bookable and not sold out"
       }
     ],
     "partnerUrl": null
@@ -3896,6 +3911,49 @@
         "url": "https://wildravenalaska.com/",
         "retrieved": "2026-12-04",
         "what": "Talkeetna company selling the Denali View dog sled tour separately from its snowmobile trips"
+      }
+    ],
+    "partnerUrl": null
+  },
+  {
+    "id": "run-by-dogs",
+    "name": "Run By Dogs",
+    "state": "NY",
+    "town": "Sharon Springs",
+    "summary": "Run By Dogs in Sharon Springs sells a one-hour private mushing visit on a property in Schoharie County. Guests meet the sled dogs at the Red Lantern Heritage Center, learn to harness and hook up a team, and ride a loop of about 10 acres on groomed trails. A musher guides the hour. If there is no snow, the page says the team uses a wheeled cart.",
+    "season": "The homepage says dog sledding runs from late November through March and that the reservation calendar will open when the season opens. The booking service linked from the mushing page lists a first session start of 27 December 2026 at 16:00 UTC (11:00 a.m. Eastern) and a last session end of 28 December 2026 at 18:15 UTC (1:15 p.m. Eastern).",
+    "tourTypes": [
+      "ride-along",
+      "kennel-tour"
+    ],
+    "driveYourOwn": false,
+    "duration": "1 hour, with arrival 20 minutes early. The service text says trail conditions can change the length of the ride.",
+    "priceMin": 300,
+    "priceMax": null,
+    "priceBasis": "unspecified",
+    "priceAsOf": "2026-12-05",
+    "priceNote": "$300 per hour for a party of any size, up to four rides. The booking service lists a $125 deposit and allows the full amount to be paid up front. The figure is not labeled per person.",
+    "minAge": null,
+    "weightLimit": "300 pounds per ride, any combination of passengers",
+    "kidFriendly": true,
+    "kidNote": "The mushing page invites families and children. Guests under 18 must have an adult chaperone. A minimum age is not printed.",
+    "bookingUrl": "https://www.runbydogs.com/book-online",
+    "website": "https://www.runbydogs.com/",
+    "sources": [
+      {
+        "url": "https://www.runbydogs.com/mushing-experiences",
+        "retrieved": "2026-12-05",
+        "what": "One-hour mushing in Schoharie County at $300 per hour for any size party, up to four rides, guided by a musher, with a wheeled cart if there is no snow, and guests under 18 with an adult chaperone. The embedded booking service lists a $300 fixed price, a $125 deposit, online booking, a 300-pound limit per ride for any combination of passengers, arrival 20 minutes early, the meeting place as 277 Stagecoach Road in Sharon Springs, a first session start of 27 December 2026 at 16:00 UTC, and a last session end of 28 December 2026 at 18:15 UTC. The service record was updated 29 November 2026"
+      },
+      {
+        "url": "https://www.runbydogs.com/book-online",
+        "retrieved": "2026-12-05",
+        "what": "Book-online page lists the 1-hour Mushing Experience at $300"
+      },
+      {
+        "url": "https://www.runbydogs.com/",
+        "retrieved": "2026-12-05",
+        "what": "Homepage says dog sledding is offered late November through March and that the reservation calendar will open when the season opens"
       }
     ],
     "partnerUrl": null

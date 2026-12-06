@@ -3957,5 +3957,73 @@
       }
     ],
     "partnerUrl": null
+  },
+  {
+    "id": "1st-alaska-tours",
+    "name": "1st Alaska Tours",
+    "state": "AK",
+    "town": "Fairbanks",
+    "summary": "1st Alaska Tours sells winter dog sled rides and a mushing school from its Fairbanks office at 2240 Hanson Road. Peggy and Torsten Kohnert's race kennel supplies the teams. The 30-minute and 1-hour trips are sled rides on a 4-mile or 8-mile loop. The two-hour school puts each guest on a tag sled for 30 minutes, with a coach on a second sled. An evening tour adds a night ride to a yurt dinner and aurora viewing.",
+    "season": "The Chinese winter-itinerary link in the menu is labeled 1 November–10 April. The English sled pages do not print a season year.",
+    "tourTypes": [
+      "ride-along",
+      "drive-your-own"
+    ],
+    "driveYourOwn": true,
+    "duration": "30-minute rides on a 4-mile loop. 1-hour rides on an 8-mile loop. The mushing school is 2 hours: 30 minutes on the runners and 30 minutes in the sled. The aurora dinner starts with hotel pickup from 8:15 to 9:00 p.m. The page does not print how many minutes of that evening are on the sled.",
+    "priceMin": 95,
+    "priceMax": 305,
+    "priceBasis": "per-person",
+    "priceAsOf": "2026-12-06",
+    "priceNote": "30-minute ride: $95 without transportation and $150 with hotel pickup. 1-hour ride: $175 without transportation and $230 with hotel pickup. 2-hour mushing school: $250 without transportation and $305 with hotel pickup. Aurora dinner with a dog sled ride: $300, with hotel pickup from 8:15 to 9:00 p.m. Pickup is from Fairbanks hotels, not Airbnbs or private residences. Tours without transportation say kennel directions are emailed after booking. The aurora page says there is no refund if the northern lights are not seen.",
+    "minAge": "5 years on the published tours; the pages say that minimum does not apply to private tour charters",
+    "weightLimit": "250 pounds per person",
+    "kidFriendly": true,
+    "kidNote": "Published tours state a minimum age of 5. The same line says that minimum does not apply to private tour charters. No separate child fare is printed.",
+    "bookingUrl": "https://1stalaskatours.com/dog-mushing/",
+    "website": "https://1stalaskatours.com/",
+    "sources": [
+      {
+        "url": "https://1stalaskatours.com/dog-mushing/",
+        "retrieved": "2026-12-06",
+        "what": "Fairbanks product list: 30-minute rides $95 and $150, 1-hour rides $175 and $230, 2-hour mushing school $250 and $305, aurora dinner with a dog sled ride $300, and the office at 2240 Hanson Road. The Chinese winter-itinerary menu is labeled 1 November–10 April"
+      },
+      {
+        "url": "https://1stalaskatours.com/tour/30-min-dog-sledding-transportation/",
+        "retrieved": "2026-12-06",
+        "what": "30-minute ride with hotel pickup at $150, a 4-mile loop, age 5, and a 250-pound limit"
+      },
+      {
+        "url": "https://1stalaskatours.com/tour/dog-mushing-no-transportation/",
+        "retrieved": "2026-12-06",
+        "what": "30-minute ride without transportation at $95, a 4-mile loop, and kennel directions emailed after booking"
+      },
+      {
+        "url": "https://1stalaskatours.com/tour/1-hour-dog-sledding-with-transportation/",
+        "retrieved": "2026-12-06",
+        "what": "1-hour ride with hotel pickup at $230, an 8-mile loop, age 5, a 250-pound limit, and a Flybook book button. Peggy and Torsten Kohnert run the race kennel"
+      },
+      {
+        "url": "https://1stalaskatours.com/tour/dog-mushing-only/",
+        "retrieved": "2026-12-06",
+        "what": "1-hour ride without transportation at $175 and an 8-mile loop"
+      },
+      {
+        "url": "https://1stalaskatours.com/tour/2-hour-dog-mushing-with-transportation-2/",
+        "retrieved": "2026-12-06",
+        "what": "2-hour school at $305. Each guest drives a tag sled for 30 minutes while a coach rides a second sled, then spends 30 minutes in the sled"
+      },
+      {
+        "url": "https://1stalaskatours.com/tour/2-hour-dog-mushing-without-transportation/",
+        "retrieved": "2026-12-06",
+        "what": "Same tag-sled school at $250 without transportation"
+      },
+      {
+        "url": "https://1stalaskatours.com/tour/aurora-dinner-and-dog-sled-tour/",
+        "retrieved": "2026-12-06",
+        "what": "Aurora dinner with a night sled ride at $300, hotel pickup from 8:15 to 9:00 p.m., guests climb into the sled, and no refund if the aurora is not seen"
+      }
+    ],
+    "partnerUrl": null
   }
 ]

@@ -152,7 +152,7 @@ test("build() renders derived dates, per-sled units, and null-kidFriendly kidNot
     assert.equal(result.operatorsCount >= 94, true);
 
     const indexHtml = readFileSync(join(outDir, "index.html"), "utf8");
-    assert.ok(indexHtml.includes("when checked on 19 November–5 December 2026"));
+    assert.ok(indexHtml.includes("when checked on 19 November–6 December 2026"));
 
     const pawsHtml = readFileSync(join(outDir, "operators/paws-for-adventure.html"), "utf8");
     assert.ok(pawsHtml.includes("The 30-minute tour is suggested for younger children."));
